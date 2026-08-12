@@ -14,7 +14,7 @@ test.describe('1 Authentication Suite', () => {
 
   test.describe('Positive Scenarios', () => {
     test('TC_AUTH_001: Login using valid credentials', async ({ page }) => {
-      await loginPage.login('fara7.saleem@gmail.com', 'Farah123test@');
+      await loginPage.login('example@gmail.com', 'Password');
       
       await expect(page).toHaveURL(/.*farahtesting/);
       await expect(dashboardPage.searchInput).toBeVisible();
@@ -23,7 +23,7 @@ test.describe('1 Authentication Suite', () => {
 
   test.describe('Negative Scenarios', () => {
     test('TC_AUTH_004: Wrong password', async ({ page }) => {
-      await loginPage.login('fara7.saleem@gmail.com', 'Admin');
+      await loginPage.login('example@gmail.com', 'Admin');
       await expect(loginPage.errorMessage).toBeVisible();
     });
 

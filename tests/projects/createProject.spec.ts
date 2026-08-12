@@ -24,10 +24,10 @@ test.describe('Plane Project Creation', () => {
     projectPage = new ProjectPage(page);
 
     await loginPage.navigate('/sign-in');
-    await loginPage.login('fara7.saleem@gmail.com', 'Farah123test@');
-    await expect(page).toHaveURL(/.*farahtesting/);
+    await loginPage.login('example@gmail.com', 'Password');
+    await expect(page).toHaveURL(/.*exampletesting/);
 
-    await page.goto('https://app.plane.so/farahtesting/projects/');
+    await page.goto('https://app.plane.so/exampletesting/projects/');
   });
 
   test('TC_PROJ_001: Create project with all valid fields', async ({ page }) => {

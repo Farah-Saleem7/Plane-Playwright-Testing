@@ -11,10 +11,10 @@ test.describe('Plane Workspace Settings Module', () => {
     workspacePage = new WorkspacePage(page);
 
     await loginPage.navigate('/sign-in');
-    await loginPage.login('fara7.saleem@gmail.com', 'Farah123test@');
-    await expect(page).toHaveURL(/.*farahtesting/);
+    await loginPage.login('example@gmail.com', 'Password');
+    await expect(page).toHaveURL(/.*exampletesting/);
 
-    await page.goto('https://app.plane.so/farahtesting/');
+    await page.goto('https://app.plane.so/exampletesting/');
     await workspacePage.navigateToSettings();
   });
 

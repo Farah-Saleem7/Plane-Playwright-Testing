@@ -1,0 +1,149 @@
+{
+  "cookies": [
+    {
+      "name": "CLID",
+      "value": "27f0de242f6040259a90c39e1f506b6a.20260723.20270723",
+      "domain": "www.clarity.ms",
+      "path": "/",
+      "expires": 1816357730.669999,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_clck",
+      "value": "1ycby8p%5E2%5Eg7z%5E0%5E2395",
+      "domain": ".plane.so",
+      "path": "/",
+      "expires": 1816357731,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "MUID",
+      "value": "3D9F5EB903DB633F1DEF492602B2621B",
+      "domain": ".bing.com",
+      "path": "/",
+      "expires": 1818517731.363577,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1785426531.363789,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SRM_B",
+      "value": "3D9F5EB903DB633F1DEF492602B2621B",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1818517731.363901,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SM",
+      "value": "C",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MUID",
+      "value": "3D9F5EB903DB633F1DEF492602B2621B",
+      "domain": ".clarity.ms",
+      "path": "/",
+      "expires": 1818517731.468514,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": 1785426531.468764,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ANONCHK",
+      "value": "0",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": 1784822331.468853,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ph_phc_HskAKGRy7x0BEoWfyeHzYWWzcMmKG9DCail7ot7WQkA_posthog",
+      "value": "%7B%22%24device_id%22%3A%22019f8faa-510e-7253-9ff6-1c6fa708c42b%22%2C%22distinct_id%22%3A%22019f8faa-510e-7253-9ff6-1c6fa708c42b%22%2C%22%24sesid%22%3A%5B1784821731832%2C%22019f8faa-51f8-78f7-8325-98b4bed2abdf%22%2C1784821731832%5D%2C%22%24user_state%22%3A%22anonymous%22%7D",
+      "domain": ".plane.so",
+      "path": "/",
+      "expires": 1816357731,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "csrftoken",
+      "value": "v8tU9UxaIPMsksICI9Rm2WCBrRXGf7Pj",
+      "domain": ".plane.so",
+      "path": "/",
+      "expires": 1816271333.347666,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "session-id",
+      "value": "y02cfafzg2xfmm508fflga070vimfqo5xauqwxwv5ts8qdziaqbdn4p8i2lahju8xws8k4w1gom9j14stgm35dgmex54uv6aumnkvgnqjxh41nsaq6m8nklu0waz8y1v",
+      "domain": ".plane.so",
+      "path": "/",
+      "expires": 1785426533.347844,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_clsk",
+      "value": "3h6pey%5E1784821734001%5E2%5E1%5Eo.clarity.ms%2Fcollect",
+      "domain": ".plane.so",
+      "path": "/",
+      "expires": 1784908134,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://app.plane.so",
+      "localStorage": [
+        {
+          "name": "ph_phc_HskAKGRy7x0BEoWfyeHzYWWzcMmKG9DCail7ot7WQkA_posthog",
+          "value": "{\"$initialization_time\":\"2026-07-23T15:48:51.596Z\",\"$configured_session_timeout_ms\":1800000,\"distinct_id\":\"019f8faa-510e-7253-9ff6-1c6fa708c42b\",\"$device_id\":\"019f8faa-510e-7253-9ff6-1c6fa708c42b\",\"$user_state\":\"anonymous\",\"$error_tracking_suppression_rules\":[],\"$session_recording_remote_config\":{\"cache_timestamp\":1784821731762,\"enabled\":true,\"canvasFps\":null,\"canvasQuality\":null,\"consoleLogRecordingEnabled\":true,\"endpoint\":\"/s/\",\"eventTriggers\":[],\"linkedFlag\":null,\"masking\":null,\"minimumDurationMilliseconds\":null,\"networkPayloadCapture\":{\"capturePerformance\":{\"network_timing\":true,\"web_vitals\":true,\"web_vitals_allowed_metrics\":null}},\"recordCanvas\":false,\"recorderVersion\":\"v2\",\"sampleRate\":null,\"scriptConfig\":{\"script\":\"posthog-recorder\"},\"triggerMatchType\":null,\"urlBlocklist\":[],\"urlTriggers\":[],\"version\":1,\"canvasRecording\":{\"enabled\":false,\"fps\":null,\"quality\":null}},\"$autocapture_disabled_server_side\":false,\"$product_tours_enabled_server_side\":false,\"$heatmaps_enabled_server_side\":true,\"$web_vitals_enabled_server_side\":true,\"$web_vitals_allowed_metrics\":null,\"$exception_capture_enabled_server_side\":true,\"$dead_clicks_enabled_server_side\":true,\"$sesid\":[1784821731832,\"019f8faa-51f8-78f7-8325-98b4bed2abdf\",1784821731832],\"$client_session_props\":{\"sessionId\":\"019f8faa-51f8-78f7-8325-98b4bed2abdf\",\"props\":{\"r\":\"$direct\",\"u\":\"https://app.plane.so/\"}}}"
+        },
+        {
+          "name": "userLanguage",
+          "value": "en"
+        }
+      ]
+    }
+  ]
+}

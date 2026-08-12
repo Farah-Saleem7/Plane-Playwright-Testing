@@ -11,8 +11,8 @@ test.describe('Plane Your Work Dashboard Module', () => {
     yourWorkPage = new YourWorkPage(page);
 
     await loginPage.navigate('/sign-in');
-    await loginPage.login('fara7.saleem@gmail.com', 'Farah123test@');
-    await expect(page).toHaveURL(/.*farahtesting/);
+    await loginPage.login('example@gmail.com', 'Password');
+    await expect(page).toHaveURL(/.*exampletesting/);
 
     await yourWorkPage.navigateToYourWork();
     await expect(page).toHaveURL(/.*profile/);
